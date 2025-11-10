@@ -39,7 +39,7 @@ function ModernBiddingPlatform() {
   const [activeTab, setActiveTab] = useState('active');
   const [selectedFilter, setSelectedFilter] = useState('all');
   const [showMobileMenu, setShowMobileMenu] = useState(false);
-  const [hoveredCard, setHoveredCard] = useState(null);
+  const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
   const categories = [
     { id: 'all', name: 'الكل', icon: Package, count: 312, color: '#34656D' },

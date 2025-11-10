@@ -48,7 +48,7 @@ function EliteFreelancePlatform() {
   const [searchQuery, setSearchQuery] = useState('');
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [selectedFilter, setSelectedFilter] = useState('featured');
-  const [hoveredCard, setHoveredCard] = useState(null);
+  const [hoveredCard, setHoveredCard] = useState<number | null>(null);
   const [activeTestimonial, setActiveTestimonial] = useState(0);
 
   useEffect(() => {
@@ -754,7 +754,7 @@ function EliteFreelancePlatform() {
                             عاجل
                           </span>
                         )}
-                        {project.premium && (
+                        {(project as any).premium && (
                           <span className="flex items-center gap-1.5 rounded-full bg-gradient-to-r from-amber-400 to-amber-500 px-3 py-1.5 text-xs font-bold text-white">
                             <Crown className="h-3.5 w-3.5" />
                             بريميوم

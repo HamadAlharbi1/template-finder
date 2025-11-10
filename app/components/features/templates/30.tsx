@@ -36,7 +36,21 @@ import { useState } from 'react';
 function ModernBiddingPlatform() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState('all');
-  const [selectedProject, setSelectedProject] = useState(null);
+  const [selectedProject, setSelectedProject] = useState<{
+    id: number;
+    title: string;
+    category: string;
+    budget: string;
+    bids: number;
+    timeLeft: string;
+    client: string;
+    verified: boolean;
+    description: string;
+    skills: string[];
+    rating: number;
+    location: string;
+    type: string;
+  } | null>(null);
 
   const categories = [
     { id: 'all', name: 'جميع المشاريع', icon: Layers, count: 248 },

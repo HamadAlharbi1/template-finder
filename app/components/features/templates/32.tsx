@@ -39,7 +39,23 @@ import { useState } from 'react';
 function ProfessionalBiddingPlatform() {
   const [activeCategory, setActiveCategory] = useState('all');
   const [showFilters, setShowFilters] = useState(false);
-  const [selectedProject, setSelectedProject] = useState(null);
+  const [selectedProject, setSelectedProject] = useState<{
+    id: number;
+    title: string;
+    entity: string;
+    category: string;
+    budget: { min: number; max: number };
+    deadline: string;
+    proposals: number;
+    views: number;
+    status: string;
+    verified: boolean;
+    rating: number;
+    description: string;
+    requirements: string[];
+    deliverables: string[];
+    tags: string[];
+  } | null>(null);
   const [activeTab, setActiveTab] = useState('overview');
 
   const categories = [

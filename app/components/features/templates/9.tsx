@@ -101,7 +101,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 function ModernFreelancePlatform() {
   const [scrollY, setScrollY] = useState(0);
   const [activeCategory, setActiveCategory] = useState(0);
-  const [hoveredCard, setHoveredCard] = useState(null);
+  const [hoveredCard, setHoveredCard] = useState<number | null>(null);
   const [currentTestimonial, setCurrentTestimonial] = useState(0);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [selectedTab, setSelectedTab] = useState('all');

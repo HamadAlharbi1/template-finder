@@ -946,7 +946,7 @@ function ModernFreelancePlatform() {
                         <div className="text-left lg:text-right">
                           <p className="mb-2 text-5xl font-black text-[#243642]">
                             {project.budget.type === 'fixed'
-                              ? `${(project.budget.amount / 1000).toFixed(0)}K`
+                              ? `${((project.budget.amount || 0) / 1000).toFixed(0)}K`
                               : `${project.budget.min}-${project.budget.max}`}
                           </p>
                           <p className="text-sm font-bold text-[#629584]">

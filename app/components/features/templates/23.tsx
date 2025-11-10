@@ -36,8 +36,8 @@ import React, { useEffect, useState } from 'react';
 function ModernFreelancePlatform() {
   const [scrollY, setScrollY] = useState(0);
   const [activeTab, setActiveTab] = useState('projects');
-  const [selectedCategory, setSelectedCategory] = useState(null);
-  const [hoveredCard, setHoveredCard] = useState(null);
+  const [selectedCategory, setSelectedCategory] = useState<number | null>(null);
+  const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY);

@@ -115,7 +115,7 @@ function ModernBiddingPlatform() {
     { label: 'معدل التنفيذ', value: '96%', icon: TrendingUp, change: '+4%' },
   ];
 
-  const toggleSave = (id) => {
+  const toggleSave = (id: number) => {
     setSavedItems((prev) => {
       const newSet = new Set(prev);
       if (newSet.has(id)) {

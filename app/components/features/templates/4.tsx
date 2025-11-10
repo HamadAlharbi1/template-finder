@@ -62,7 +62,7 @@ function EarthyPlatform() {
   const [scrollY, setScrollY] = useState(0);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeCategory, setActiveCategory] = useState(0);
-  const [hoveredService, setHoveredService] = useState(null);
+  const [hoveredService, setHoveredService] = useState<number | null>(null);
   const [currentTestimonial, setCurrentTestimonial] = useState(0);
 
   useEffect(() => {

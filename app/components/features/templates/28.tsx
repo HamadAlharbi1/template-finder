@@ -29,7 +29,7 @@ import React, { useEffect, useState } from 'react';
 
 function ProfessionalBiddingPlatform() {
   const [activeTab, setActiveTab] = useState('all');
-  const [selectedCategory, setSelectedCategory] = useState(null);
+  const [selectedCategory, setSelectedCategory] = useState<number | null>(null);
   const [showFilters, setShowFilters] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 

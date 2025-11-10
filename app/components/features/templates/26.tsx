@@ -28,7 +28,7 @@ import React, { useEffect, useState } from 'react';
 function MinimalistFreelancePlatform() {
   const [scrollY, setScrollY] = useState(0);
   const [activeFilter, setActiveFilter] = useState('all');
-  const [hoveredProject, setHoveredProject] = useState(null);
+  const [hoveredProject, setHoveredProject] = useState<number | null>(null);
   const [isSearchFocused, setIsSearchFocused] = useState(false);
 
   useEffect(() => {

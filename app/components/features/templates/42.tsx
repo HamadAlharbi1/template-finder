@@ -97,7 +97,7 @@ function EliteCorporatePlatform() {
     { label: 'الشركات المعتمدة', value: '1,847', change: '+156', icon: Shield, color: '#0C2B4E' },
   ];
 
-  const toggleSave = (id) => {
+  const toggleSave = (id: number) => {
     setSavedItems(prev => {
       const newSet = new Set(prev);
       if (newSet.has(id)) {

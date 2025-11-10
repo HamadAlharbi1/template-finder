@@ -36,7 +36,24 @@ import { useState } from 'react';
 function NaturalBiddingPlatform() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeTab, setActiveTab] = useState('all');
-  const [selectedProject, setSelectedProject] = useState(null);
+  const [selectedProject, setSelectedProject] = useState<{
+    id: number;
+    title: string;
+    category: string;
+    budget: string;
+    bids: number;
+    timeLeft: string;
+    client: string;
+    verified: boolean;
+    urgent: boolean;
+    description: string;
+    skills: string[];
+    rating: number;
+    location: string;
+    type: string;
+    views: number;
+    saved: number;
+  } | null>(null);
 
   const categories = [
     { id: 'all', name: 'الكل', icon: Layers, count: 248, color: '#578E7E' },

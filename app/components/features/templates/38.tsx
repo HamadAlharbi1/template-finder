@@ -156,7 +156,7 @@ function WarmElegantPlatform() {
     { label: 'معدل النجاح', value: '94%', icon: TrendingUp, trend: '+3%' },
   ];
 
-  const toggleSave = (id) => {
+  const toggleSave = (id: number) => {
     setSavedItems((prev) => {
       const newSet = new Set(prev);
       if (newSet.has(id)) {

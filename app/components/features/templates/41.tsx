@@ -146,7 +146,7 @@ function ModernProfessionalPlatform() {
     { label: 'الشركات المعتمدة', value: '1,847', change: '+156', trend: 'up', icon: Shield, color: '#ACB1D6' },
   ];
 
-  const toggleSave = (id) => {
+  const toggleSave = (id: number) => {
     setSavedProjects(prev => {
       const newSet = new Set(prev);
       if (newSet.has(id)) {

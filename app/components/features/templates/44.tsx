@@ -97,7 +97,7 @@ function ElegantCalmPlatform() {
     { label: 'القيمة الإجمالية', value: '248M', icon: DollarSign, change: '+18%', trend: 'up' },
   ];
 
-  const toggleSave = (id) => {
+  const toggleSave = (id: number) => {
     setSavedProjects(prev => {
       const newSet = new Set(prev);
       if (newSet.has(id)) {

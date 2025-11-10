@@ -41,7 +41,7 @@ import React, { useEffect, useState } from 'react';
 function PremiumFreelancePlatform() {
   const [scrollY, setScrollY] = useState(0);
   const [activeTab, setActiveTab] = useState('projects');
-  const [selectedCategory, setSelectedCategory] = useState(null);
+  const [selectedCategory, setSelectedCategory] = useState<number | null>(null);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   useEffect(() => {

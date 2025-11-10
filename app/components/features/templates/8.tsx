@@ -29,7 +29,7 @@ import { useEffect, useState } from 'react';
 function PremiumFreelancePlatform() {
   const [scrollY, setScrollY] = useState(0);
   const [activeTab, setActiveTab] = useState(0);
-  const [hoveredService, setHoveredService] = useState(null);
+  const [hoveredService, setHoveredService] = useState<number | null>(null);
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 

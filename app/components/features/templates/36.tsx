@@ -130,7 +130,7 @@ function SteelBluePlatform() {
     { label: 'معدل التنفيذ', value: '96%', icon: TrendingUp, trend: '+4%', color: '#2D7A5F' },
   ];
 
-  const toggleSave = (id) => {
+  const toggleSave = (id: number) => {
     setSavedProjects((prev) => {
       const newSet = new Set(prev);
       if (newSet.has(id)) {

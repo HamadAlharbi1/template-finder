@@ -46,10 +46,10 @@ import React, { useEffect, useState } from 'react';
 function CreativeFreelancePlatform() {
   const [scrollY, setScrollY] = useState(0);
   const [activeView, setActiveView] = useState('grid');
-  const [selectedCategory, setSelectedCategory] = useState(null);
+  const [selectedCategory, setSelectedCategory] = useState<number | null>(null);
   const [isSearchFocused, setIsSearchFocused] = useState(false);
   const [activeTab, setActiveTab] = useState('projects');
-  const [hoveredCard, setHoveredCard] = useState(null);
+  const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY);

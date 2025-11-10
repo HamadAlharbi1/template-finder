@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 function CreativeVibrantPlatform() {
   const [activeTab, setActiveTab] = useState('active');
-  const [selectedCategory, setSelectedCategory] = useState(null);
+  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [likedProjects, setLikedProjects] = useState(new Set([1, 3]));
   const [viewMode, setViewMode] = useState('grid');
 
@@ -140,7 +140,7 @@ function CreativeVibrantPlatform() {
     { label: 'الجهات المشاركة', value: '89', change: '+12', icon: Building2, color: '#C3ACD0' },
   ];
 
-  const toggleLike = (id) => {
+  const toggleLike = (id: number) => {
     setLikedProjects(prev => {
       const newSet = new Set(prev);
       if (newSet.has(id)) {

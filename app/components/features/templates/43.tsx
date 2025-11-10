@@ -123,7 +123,7 @@ function VibrantNaturalPlatform() {
 		{ label: 'الشركات النشطة', value: '856', change: '+12%', icon: Building2, trend: 'up' },
 	];
 
-	const toggleLike = (id) => {
+	const toggleLike = (id: number) => {
 		setLikedProjects((prev) => {
 			const newSet = new Set(prev);
 			if (newSet.has(id)) {

@@ -31,8 +31,8 @@ import { useEffect, useState } from 'react';
 function PremiumFreelancePlatform() {
   const [scrollY, setScrollY] = useState(0);
   const [activeTab, setActiveTab] = useState('all');
-  const [hoveredProject, setHoveredProject] = useState(null);
-  const [selectedCategory, setSelectedCategory] = useState(null);
+  const [hoveredProject, setHoveredProject] = useState<number | null>(null);
+  const [selectedCategory, setSelectedCategory] = useState<number | null>(null);
   const [currentSlide, setCurrentSlide] = useState(0);
 
   useEffect(() => {

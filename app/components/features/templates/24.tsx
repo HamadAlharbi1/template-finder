@@ -38,7 +38,7 @@ function FuturisticFreelancePlatform() {
 const [scrollY, setScrollY] = useState(0);
 const [activeFilter, setActiveFilter] = useState('all');
 const [searchFocused, setSearchFocused] = useState(false);
-const [hoveredProject, setHoveredProject] = useState(null);
+const [hoveredProject, setHoveredProject] = useState<number | null>(null);
 
 useEffect(() => {
 const handleScroll = () => setScrollY(window.scrollY);
